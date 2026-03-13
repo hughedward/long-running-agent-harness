@@ -455,7 +455,6 @@ Special thanks to the Claude Agent SDK team for tools and inspiration for long-r
 
 - 🐛 [Report Bug](https://github.com/yourusername/long-running-agent-harness/issues)
 - 💡 [Feature Request](https://github.com/yourusername/long-running-agent-harness/discussions)
-- 📧 Contact: your-email@example.com
 
 ---
 
