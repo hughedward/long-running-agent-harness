@@ -455,7 +455,6 @@ git push origin feature/amazing-feature
 
 - 🐛 [提交 Bug](https://github.com/yourusername/long-running-agent-harness/issues)
 - 💡 [功能建议](https://github.com/yourusername/long-running-agent-harness/discussions)
-- 📧 联系：your-email@example.com
 
 ---
 
