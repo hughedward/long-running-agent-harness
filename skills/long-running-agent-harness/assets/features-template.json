@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "project": "{{PROJECT_NAME}}",
+  "generated_at": "{{TIMESTAMP}}",
+  "features": [
+    {
+      "id": "feat-001",
+      "category": "core",
+      "priority": "high",
+      "description": "Application loads without errors",
+      "steps": [
+        "Navigate to the application URL",
+        "Verify page loads completely",
+        "Check console for JavaScript errors",
+        "Verify no 404 errors in network tab"
+      ],
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "feat-002",
+      "category": "core",
+      "priority": "high",
+      "description": "Core navigation is accessible",
+      "steps": [
+        "Verify all navigation links are visible",
+        "Click each navigation link",
+        "Verify correct page/route loads",
+        "Verify URL updates correctly"
+      ],
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "feat-003",
+      "category": "ui",
+      "priority": "high",
+      "description": "Responsive layout works on desktop",
+      "steps": [
+        "Open application on desktop viewport (1920x1080)",
+        "Verify all elements are properly aligned",
+        "Check that no horizontal scroll appears",
+        "Verify navigation is accessible"
+      ],
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "feat-004",
+      "category": "ui",
+      "priority": "high",
+      "description": "Responsive layout works on mobile",
+      "steps": [
+        "Open application on mobile viewport (375x667)",
+        "Verify layout adapts correctly",
+        "Check touch targets are appropriate size",
+        "Verify no content overflow issues"
+      ],
+      "passes": false,
+      "notes": ""
+    }
+  ],
+  "completed_count": 0,
+  "total_count": 4
+}
